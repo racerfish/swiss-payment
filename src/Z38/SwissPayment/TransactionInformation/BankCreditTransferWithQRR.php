@@ -47,7 +47,7 @@ class BankCreditTransferWithQRR extends BankCreditTransfer
         }
         $this->creditorReference = $creditorReference;
 
-        if (!preg_match('/^CH[0-9]{2}3/', $creditorIBAN->normalize())) {
+        if (!preg_match('/^(CH|LI)[0-9]{2}3/', $creditorIBAN->normalize())) {
             throw new InvalidArgumentException('The IBAN must be a QR-IBAN');
         }
 

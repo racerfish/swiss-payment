@@ -3,6 +3,7 @@
 ## 0.8.0 (2021-xx-yy)
 
   * Renamed Mixed to MixedMoney (reserved word as of PHP 7).
+  * Accept Liechtenstein QR-IBANs for credit transfers with a QR reference.
   * Dropped support for PHP 5.6.
 
 ## 0.7.0 (2019-01-05)
